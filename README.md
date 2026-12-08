@@ -7,6 +7,7 @@ My Python DSA and LeetCode practice
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0412-fizz-buzz](https://github.com/Raghav2024cloud/leetcode-dsa-journey/tree/main/0412-fizz-buzz/) | Easy |
+| [2525-categorize-box-according-to-criteria](https://github.com/Raghav2024cloud/leetcode-dsa-journey/tree/main/2525-categorize-box-according-to-criteria/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
