@@ -1,13 +1,15 @@
 class Solution(object):
     def isThree(self, n):
-        count = 0
-        i= 1
-        while i<=n :
-           if n%i == 0 :
-             count+=1
-           i+=1
-        if count == 3:
-           return True 
-        else:
-           return False
+        root = int(n**0.5)
+        if root*root != n:
+            return False
+        if root<2:
+            return False
+        i=2
+        while i*i<= root:
+            if root%i == 0:
+                return False
+            
+            i+=1
 
+        return True
