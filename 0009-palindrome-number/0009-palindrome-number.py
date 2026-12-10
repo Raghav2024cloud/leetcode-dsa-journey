@@ -3,7 +3,7 @@ class Solution(object):
      s = str(x)
      n =len(s)
      r=""
-     for i in range(1,n+1):
+     while(n):
         r += s[n-1]
         n-=1
      if r==s:
