@@ -20,6 +20,7 @@ My Python DSA and LeetCode practice
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0054-spiral-matrix](https://github.com/Raghav2024cloud/leetcode-dsa-journey/tree/main/0054-spiral-matrix/) | Medium |
 | [0412-fizz-buzz](https://github.com/Raghav2024cloud/leetcode-dsa-journey/tree/main/0412-fizz-buzz/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -44,9 +45,14 @@ My Python DSA and LeetCode practice
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0054-spiral-matrix](https://github.com/Raghav2024cloud/leetcode-dsa-journey/tree/main/0054-spiral-matrix/) | Medium |
 | [1480-running-sum-of-1d-array](https://github.com/Raghav2024cloud/leetcode-dsa-journey/tree/main/1480-running-sum-of-1d-array/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/Raghav2024cloud/leetcode-dsa-journey/tree/main/1480-running-sum-of-1d-array/) | Easy |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0054-spiral-matrix](https://github.com/Raghav2024cloud/leetcode-dsa-journey/tree/main/0054-spiral-matrix/) | Medium |
 <!---LeetCode Topics End-->
