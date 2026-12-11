@@ -46,6 +46,7 @@ My Python DSA and LeetCode practice
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/Raghav2024cloud/leetcode-dsa-journey/tree/main/0054-spiral-matrix/) | Medium |
+| [0283-move-zeroes](https://github.com/Raghav2024cloud/leetcode-dsa-journey/tree/main/0283-move-zeroes/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/Raghav2024cloud/leetcode-dsa-journey/tree/main/1480-running-sum-of-1d-array/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
@@ -55,4 +56,8 @@ My Python DSA and LeetCode practice
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/Raghav2024cloud/leetcode-dsa-journey/tree/main/0054-spiral-matrix/) | Medium |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0283-move-zeroes](https://github.com/Raghav2024cloud/leetcode-dsa-journey/tree/main/0283-move-zeroes/) | Easy |
 <!---LeetCode Topics End-->
