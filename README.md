@@ -41,4 +41,12 @@ My Python DSA and LeetCode practice
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1952-three-divisors](https://github.com/Raghav2024cloud/leetcode-dsa-journey/tree/main/1952-three-divisors/) | Easy |
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1480-running-sum-of-1d-array](https://github.com/Raghav2024cloud/leetcode-dsa-journey/tree/main/1480-running-sum-of-1d-array/) | Easy |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1480-running-sum-of-1d-array](https://github.com/Raghav2024cloud/leetcode-dsa-journey/tree/main/1480-running-sum-of-1d-array/) | Easy |
 <!---LeetCode Topics End-->
