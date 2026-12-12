@@ -16,6 +16,7 @@ My Python DSA and LeetCode practice
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0344-reverse-string](https://github.com/Raghav2024cloud/leetcode-dsa-journey/tree/main/0344-reverse-string/) | Easy |
 | [0412-fizz-buzz](https://github.com/Raghav2024cloud/leetcode-dsa-journey/tree/main/0412-fizz-buzz/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
@@ -60,4 +61,5 @@ My Python DSA and LeetCode practice
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0283-move-zeroes](https://github.com/Raghav2024cloud/leetcode-dsa-journey/tree/main/0283-move-zeroes/) | Easy |
+| [0344-reverse-string](https://github.com/Raghav2024cloud/leetcode-dsa-journey/tree/main/0344-reverse-string/) | Easy |
 <!---LeetCode Topics End-->
