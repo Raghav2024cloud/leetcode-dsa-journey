@@ -47,6 +47,7 @@ My Python DSA and LeetCode practice
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/Raghav2024cloud/leetcode-dsa-journey/tree/main/0054-spiral-matrix/) | Medium |
+| [0118-pascals-triangle](https://github.com/Raghav2024cloud/leetcode-dsa-journey/tree/main/0118-pascals-triangle/) | Easy |
 | [0283-move-zeroes](https://github.com/Raghav2024cloud/leetcode-dsa-journey/tree/main/0283-move-zeroes/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/Raghav2024cloud/leetcode-dsa-journey/tree/main/1480-running-sum-of-1d-array/) | Easy |
 ## Prefix Sum
@@ -62,4 +63,8 @@ My Python DSA and LeetCode practice
 | ------- | ------- |
 | [0283-move-zeroes](https://github.com/Raghav2024cloud/leetcode-dsa-journey/tree/main/0283-move-zeroes/) | Easy |
 | [0344-reverse-string](https://github.com/Raghav2024cloud/leetcode-dsa-journey/tree/main/0344-reverse-string/) | Easy |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0118-pascals-triangle](https://github.com/Raghav2024cloud/leetcode-dsa-journey/tree/main/0118-pascals-triangle/) | Easy |
 <!---LeetCode Topics End-->
