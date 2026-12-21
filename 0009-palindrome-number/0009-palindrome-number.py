@@ -15,7 +15,5 @@ class Solution(object):
            return False
          rev = rev*10+digit
          x = x//10
-       if rev == orginal:
-         return True     
-       else:
-         return False
+       return rev == orginal;    
+       
