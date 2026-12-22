@@ -9,6 +9,7 @@ My Python DSA and LeetCode practice
 | [0007-reverse-integer](https://github.com/Raghav2024cloud/leetcode-dsa-journey/tree/main/0007-reverse-integer/) | Medium |
 | [0009-palindrome-number](https://github.com/Raghav2024cloud/leetcode-dsa-journey/tree/main/0009-palindrome-number/) | Easy |
 | [0412-fizz-buzz](https://github.com/Raghav2024cloud/leetcode-dsa-journey/tree/main/0412-fizz-buzz/) | Easy |
+| [0507-perfect-number](https://github.com/Raghav2024cloud/leetcode-dsa-journey/tree/main/0507-perfect-number/) | Easy |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Raghav2024cloud/leetcode-dsa-journey/tree/main/1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Raghav2024cloud/leetcode-dsa-journey/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Raghav2024cloud/leetcode-dsa-journey/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
