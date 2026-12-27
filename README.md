@@ -19,6 +19,7 @@ My Python DSA and LeetCode practice
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0242-valid-anagram](https://github.com/Raghav2024cloud/leetcode-dsa-journey/tree/main/0242-valid-anagram/) | Easy |
 | [0344-reverse-string](https://github.com/Raghav2024cloud/leetcode-dsa-journey/tree/main/0344-reverse-string/) | Easy |
 | [0412-fizz-buzz](https://github.com/Raghav2024cloud/leetcode-dsa-journey/tree/main/0412-fizz-buzz/) | Easy |
 ## Simulation
@@ -71,4 +72,12 @@ My Python DSA and LeetCode practice
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0118-pascals-triangle](https://github.com/Raghav2024cloud/leetcode-dsa-journey/tree/main/0118-pascals-triangle/) | Easy |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0242-valid-anagram](https://github.com/Raghav2024cloud/leetcode-dsa-journey/tree/main/0242-valid-anagram/) | Easy |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0242-valid-anagram](https://github.com/Raghav2024cloud/leetcode-dsa-journey/tree/main/0242-valid-anagram/) | Easy |
 <!---LeetCode Topics End-->
